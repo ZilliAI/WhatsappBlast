@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Sessões WhatsApp (dados pessoais de autenticação)
+backend/sessions/
+
+# Uploads temporários
+backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build do frontend
+frontend/dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente
+.env
+.env.local
